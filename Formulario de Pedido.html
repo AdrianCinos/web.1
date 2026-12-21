@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <a class="enlace-rojo" href="Index.html">Inicio</a>
+    </nav>
+    <nav>
+        <a class="enlace-verde" href="teléfono.html">Información</a>
+    </nav>
+    <nav>
+        <a class="enlace-azul" href="envios.html">Envios a domicilio</a>
+    </nav>
+        <body>
+        <h7>Formulario de Registro de Usuario</h7>
+        <hr id="lineal">
+        <form action="#" method="POST">
+            <div>
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" name="nombre_usuario">
+            </div>
+            <br>
+            <div>
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" name="correo_usuario">
+            </div>
+            <br>
+            <div>
+                <label for="clave">Contraseña:</label>
+                <input type="password" id="clave" name="password_usuario">
+            </div>
+  </form>
+  <br>
+  <form action="#" method="POST">
+      <div>
+         <label for="libro">Selecciona material escolar:<label>
+         <select id="curso" name="asignatura" required>
+        <option value="">--Elige una opción</option>
+        <option value="letras">Libros de texto</option>
+        <option value="ciencias">Folios</option>
+        <option value="ciencias">Bolígrafos/Lápices/Gomas/Regla</option>
+        <option value="ciencias">Archivadores/Cuadernos</option>
+        <option value="ciencias">Pinturas/Subrayadores/Rotuladores</option>
+        <option value="ciencias">Typex/Marcapáginas/Posit</option>
+         </select>
+      </div>
+      <br>
+      <div>
+          <p>Turno para recoger el pedido o para hacer una consulta:</p>
+          <input type="radio" id="mañana" name="turno" value="mañana" checked>
+          <label for="mañana">Mañana</label>
+          <input type="radio" id="tarde" name="turno" value="tarde">
+          <label for="tarde">Tarde</label>
+      </div>
+      <br>
+      <div>
+          <label for="comentarios">Comentarios</label><br>
+          <textarea id="comentarios" name="comentarios" rows="4" cols="40" placeholder="Escriba su mensaje..."></textarea>
+      </div>
+      <button type="submit">Enviar Registro</button>
+</form>
+    
+</body>
+</html>

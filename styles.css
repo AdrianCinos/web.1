@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Love+Light&family=Shadows+Into+Light+Two&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap'); 
+@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+body {
+    border: 6px solid rgb(252, 212, 212);
+    border-radius: 20px;
+    text-align: center;
+    font-size:40px;
+    background-color: rgb(12, 83, 105);
+    background:url(foto\ de\ fonfo.jpg);
+    color: rgb(231, 231, 243);
+    font-family:'Shadows Into Light Two',sans-serif;
+    
+}
+.orange{
+    background-color: rgb(5, 78, 17);
+    color: beige;
+    border-radius: 6px;
+    margin: 5px;
+}
+.green{
+    background-color: bisque;
+    color: black;
+    border-radius: 8px;
+    margin: 5px;
+}
+.blue{
+    background-color: rgb(31, 15, 2);
+    color: rgb(189, 94, 26);
+    border-radius: 6px;
+    margin: 4px;
+}
+h1{
+    font-size: 55px;
+    color: rgb(51, 231, 255);
+    font-family:'Bebas Neue',sans-serif;
+    
+}
+h2{
+    font-size: 37px;
+    font-family:'Pt Serif', sans-serif;
+    color: blueviolet;
+}
+h3{
+    font-size: 34px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; 
+    color: rgb(86, 235, 17);
+}
+h4{
+    color: gold;
+}
+.enlace-naranja{
+    background-color: black;
+    color: aquamarine;
+    text-decoration:none;
+    font-family: fantasy;
+    font-size: 29px; 
+    line-height: 45px;
+   
+}
+.enlace-verde{
+    background-color: black;
+    color: aquamarine;
+    text-decoration:none;
+    font-family: fantasy;
+    font-size: 30px;
+    line-height: 40px;
+    
+}
+.enlace-rojo{
+    background-color: black;
+    color: aquamarine;
+    text-decoration:none;
+    font-family: fantasy;
+    font-size: 30px;
+    line-height: 40px;
+}
+.enlace-morado{
+    background-color: black;
+    color: aquamarine;
+    text-decoration:none;
+    font-family: fantasy;
+    font-size: 30px;
+    line-height: 40px; 
+}
+.enlace-azul{
+    background-color: black;
+    color: aquamarine;
+    text-decoration:none;
+    font-family: fantasy;
+    font-size: 30px;
+    line-height: 40px;
+}
+a:hover{
+    color: white;
+}
+ul{
+    margin-left:690px;
+    margin-right:750px;
+}
+ol{
+   margin-left:690px;
+   margin-right: 733px;
+}
+.table{
+text-align: center;
+}
+h2{
+    width: fit-content;
+    padding: 10px;
+    border: 5px solid #b414ff; 
+    margin: 5px;
+    background-color: rgb(255, 146, 57);
+    margin-left: 20em;
+}
+table{
+    margin-left: 2px;
+    border: 8.5px solid #3efa0f;
+    background-color: rgb(187, 17, 88);
+    font-size: 25px;
+    
+}
+a:hover{
+    cursor: default;
+}
+#material{
+    text-align: center;
+}
+hr{
+    border-width: 4px;
+    border-style: solid;
+    border-color: rgb(255, 0, 255);
+    width: 15.5%;
+    box-shadow: 0px 0px 10px rgb(218, 97, 255);
+}
+img{
+    border: 50px solid rgb(123, 121, 231);
+    border-radius: 40px solid rgb(123, 121, 231);
+    border-width: 4px;
+    border-style: solid;
+    border-color: rgb(255, 0, 255);
+    width: 23%;
+    box-shadow: 0px 0px 10px rgb(218, 97, 255);
+}
+
